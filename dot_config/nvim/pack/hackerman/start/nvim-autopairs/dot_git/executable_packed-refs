@@ -1,0 +1,4 @@
+# pack-refs with: peeled fully-peeled sorted 
+886ef6e5fe437c567b0530f9bacfcc7a43a3ce9e refs/remotes/origin/bot/vimdoc/master
+23320e75953ac82e559c610bec5a90d9c6dfa743 refs/remotes/origin/master
+022a2b88947bb4cd82cac7ef77d4ba42545d7a3c refs/remotes/origin/python-f-string
